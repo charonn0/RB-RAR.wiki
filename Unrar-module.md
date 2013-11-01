@@ -17,12 +17,22 @@ Returns the DLLVersion of unrar.dll
 ## External Methods (declares)
 
     Protected Soft Declare Function RARCloseArchive Lib "UnRAR" (Handle As Integer) As Integer
-    Protected Soft Declare Function RARGetDllVersion Lib "UnRAR" () As Integer
-    Protected Soft Declare Function RAROpenArchive Lib "UnRAR" (ByRef Data As RAROpenArchiveData) As Integer
-    Protected Soft Declare Function RARProcessFile Lib "UnRAR" (Handle As Integer, Operation As Integer, Desintation As CString, DestName As CString) As Integer
-    Protected Soft Declare Function RARReadHeader Lib "UnRAR" (Handle As Integer, ByRef HeaderData As RARHeaderData) As Integer
-    Protected Soft Declare Sub RARSetPassword Lib "UnRAR" (Handle As Integer, Password As CString)
+Closes a RAR handle previously obtained from `RAROpenArchive`
 
+    Protected Soft Declare Function RARGetDllVersion Lib "UnRAR" () As Integer
+Returns the DLL version.
+
+    Protected Soft Declare Function RAROpenArchive Lib "UnRAR" (ByRef Data As RAROpenArchiveData) As Integer
+Opens the RAR file specified in the `RAROpenArchiveData` structure. Populates the structure and returns a RARHandle.
+
+    Protected Soft Declare Function RARProcessFile Lib "UnRAR" (Handle As Integer, Operation As Integer, Desintation As CString, DestName As CString) As Integer
+Performs the `Operation` on the current item and moves the current position in the archive to the next item. `Destination` and `DestName` are used only for extraction; `Destination` is the path to the directory in which to extract the item, `DestName` specifies the absolute path of the file to extract to.
+
+    Protected Soft Declare Function RARReadHeader Lib "UnRAR" (Handle As Integer, ByRef HeaderData As RARHeaderData) As Integer
+Reads the RAR header structure for the current item. Returns `0` on success or a RAR error code on error.
+
+    Protected Soft Declare Sub RARSetPassword Lib "UnRAR" (Handle As Integer, Password As CString)
+Sets the encryption password for a RAR handle.
 
 ## Constants
     Const ArchiveFlag_AuthenticityInfo = &h020
