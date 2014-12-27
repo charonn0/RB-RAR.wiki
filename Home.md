@@ -2,7 +2,7 @@ This project implements bindings for RealStudio and Xojo Win32 applications to e
 using the unrar library available here: http://www.rarlab.com/rar/UnRARDLL.exe. The unrar.dll file 
 must be stored on Windows' search path or in the same directory as your executable.
 
-The project consists of a [[module|UnRar Module]] containing two classes: [[RARchive]] and [[RARItem]].
+The project consists of a [[module|UnRar Module]] containing two classes: [[RARchive]], [[RARItem]], and [[ArchiveIterator]].
 
 The RARchive class represents an entire WinRAR archive. Pass the RAR file to the class constructor:
 ```vbnet
