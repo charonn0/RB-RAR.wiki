@@ -1,8 +1,8 @@
-# [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[RARItem](https://github.com/charonn0/RB-RAR/wiki/RARItem).IsEncrypted
+# [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[RARItem](https://github.com/charonn0/RB-RAR/wiki/RARItem).IsSolid
 
 ##Method Signature
 ```vbnet
-Function IsEncrypted() As Boolean
+Function IsSolid() As Boolean
 ```
 ##Return Value
-Returns `True` if the *data* represented by the archive entry is encrypted. Note that this is different from an encrypted archive entry.
+Returns `True` if the archive entry was packed in solid mode.
