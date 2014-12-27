@@ -1,5 +1,5 @@
 This project implements bindings for RealStudio and Xojo Win32 applications to extract RAR archives 
-using the unrar library available here: http://www.rarlab.com/rar/UnRARDLL.exe. The unrar.dll file 
+using the [official unrar library](http://www.rarlab.com/rar/UnRARDLL.exe). The unrar.dll file 
 must be stored on Windows' search path or in the same directory as your executable.
 
 The project consists of a [[module|UnRar Module]] containing two classes: [[RARchive]], [[RARItem]], and [[ArchiveIterator]].
