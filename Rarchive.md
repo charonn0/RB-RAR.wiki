@@ -24,6 +24,7 @@ instance can have the archive open (for extraction, header reading, testing, or 
 
 ##Methods
 * [Comment](https://github.com/charonn0/RB-RAR/wiki/RARchive.Comment)
+* [Constructor](https://github.com/charonn0/RB-RAR/wiki/RARchive.Constructor)
 * [Count](https://github.com/charonn0/RB-RAR/wiki/RARchive.Count)
 * [ExtractItem](https://github.com/charonn0/RB-RAR/wiki/RARchive.ExtractItem)
 * [Item](https://github.com/charonn0/RB-RAR/wiki/RARchive.Item)
