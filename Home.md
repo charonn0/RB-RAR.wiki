@@ -1,8 +1,8 @@
 This project implements bindings for RealStudio and Xojo Win32 applications to extract RAR archives 
-using the [official unrar library](http://www.rarlab.com/rar/UnRARDLL.exe). The unrar.dll file 
+using the [official unrar library](http://www.rarlab.com/rar/UnRARDLL.exe). The `unrar.dll` file 
 must be stored on Windows' search path or in the same directory as your executable.
 
-The project consists of a [[module|UnRar Module]] containing two classes: [[RARchive]], [[RARItem]], and [[ArchiveIterator]].
+The project consists of a [module](https://github.com/charonn0/RB-RAR/wiki/Unrar-module) containing three classes: [RARchive](https://github.com/charonn0/RB-RAR/wiki/RARchive), [RARItem](https://github.com/charonn0/RB-RAR/wiki/RARItem), and [ArchiveIterator](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator).
 
 The RARchive class represents an entire WinRAR archive. Pass the RAR file to the class constructor:
 ```vbnet
@@ -10,10 +10,9 @@ The RARchive class represents an entire WinRAR archive. Pass the RAR file to the
     Dim myRARchive As New RARChive(rarfile)
 ```	
 Once a RARchive is instantiated, you can get metadata on any file in the archive by using the 
-RARchive.Item method. This method accepts the index of the item in the archive and returns a RARItem
-representing that item.
+[`RARchive.Item`](https://github.com/charonn0/RB-RAR/wiki/RARchive.Item) method. This method accepts the index of the item in the archive and returns a `RARItem` representing that item.
 
-Interacting with individual RARitems in a RARchive is index-based. Continuing the above code sample, the
+Interacting with individual `RARitems` in a `RARchive` is index-based. Continuing the above code sample, the
 following code will extract the first item (index=0) from the archive to a user-selected location:
 ```vbnet  
     Dim item As RARItem = myRARchive.Item(0) ' the first file is at index zero
