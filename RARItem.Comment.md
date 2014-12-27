@@ -5,7 +5,7 @@
 Function Comment() As String
 ```
 ##Return Value
-The most comment for the archive entry, if any.
+The comment for the archive entry, if any.
 
 ##Notes
 Each entry in an archive may (but rarely do) have a comment in addition to the archive comment. 
