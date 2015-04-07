@@ -9,3 +9,6 @@ The most recent UnRAR error number for the ArchiveIterator.
 
 ##Notes
 This value is updated after every call into the UnRAR library.
+
+##See also
+* [UnRAR.FormatError](https://github.com/charonn0/RB-RAR/wiki/UnRAR.FormatError)
