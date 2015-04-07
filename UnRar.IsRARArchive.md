@@ -13,4 +13,4 @@ Function IsRARArchive(Extends Arch As FolderItem) As Boolean
 Returns `True` if the file is likely a RAR archive.
 
 ##Notes
-This method extends the FolderItem class.
+This method [extends](http://docs.xojo.com/index.php/Extends) the FolderItem class.
