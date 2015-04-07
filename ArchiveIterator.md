@@ -30,5 +30,14 @@ Only one instance can have a given archive open at any given moment.
 ##Shared Methods
 * [Open](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.Open)
 
+##Example
+```vbnet
+  Dim archive As FolderItem ' assume a valid RAR archive
+  Dim rar As UnRAR.ArchiveIterator = UnRAR.IterateArchive(archive)
+  Do Until rar.LastError <> 0
+    If Not rar.ProcessItem(UnRAR.RAR_EXTRACT) Then Exit Do
+  Loop
+  rar.Close
+```
 ##See also
 * [UnRar.IterateArchive](https://github.com/charonn0/RB-RAR/wiki/UnRar.IterateArchive) method.
