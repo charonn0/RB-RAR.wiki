@@ -6,11 +6,17 @@ Protected Class ArchiveIterator
 ```
 
 ##Notes
-To Do
+This class processes a RAR archive. Pass the RAR archive as a `FolderItem` to the class [Constructor](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.Constructor). The archive is processed one entry at a time, from the first entry to the last. 
+
+Create a new instance, and access the [CurrentItem](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.CurrentItem) method to read the headers of the current item in the archive.
+
+Call the [ProcessItem](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.ProcessItem) method to process the current item and then advance the selection to the next item in the archive. `ProcessItem` will return `True` until an error occurs; note that this includes the end of the archive, so check [LastError](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.LastError) for details.
+
+Only one instance can have a given archive open at any given moment.
 
 ##Methods
 * [Close](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.Close)
-* [Constructor](https://github.com/charonn0/RB-RAR/wiki/RARchive.Constructor)
+* [Constructor](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.Constructor)
 * [CurrentIndex](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.CurrentIndex)
 * [CurrentItem](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.CurrentItem)
 * [Destructor](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.Destructor)
@@ -19,3 +25,7 @@ To Do
 * [ProcessItem](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.ProcessItem)
 * [RARFile](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.RARFile)
 * [Reset](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.Reset)
+
+
+##Shared Methods
+* [Open](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.Open)
