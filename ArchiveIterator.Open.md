@@ -16,5 +16,5 @@ Shared Function Open(RARFile As FolderItem, Mode As Integer, Password As String)
 Returns an instance of `ArchiveIterator` using the archive file, mode, and password.
 
 ##See also
-[UnRAR.IterateArchive](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IterateArchive)
-[ArchiveIterator.Constructor](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.Constructor)
+* [UnRAR.IterateArchive](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IterateArchive)
+* [ArchiveIterator.Constructor](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.Constructor)
