@@ -29,3 +29,6 @@ Only one instance can have a given archive open at any given moment.
 
 ##Shared Methods
 * [Open](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.Open)
+
+##See also
+* [UnRar.IterateArchive](https://github.com/charonn0/RB-RAR/wiki/UnRar.IterateArchive) method.
