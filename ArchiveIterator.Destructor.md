@@ -4,7 +4,7 @@
 ```vbnet
 Private Sub Destructor()
 ```
-##Return value
+##Notes
 Closes the archive and destroys the instance.
 
 ##See also
