@@ -9,7 +9,7 @@ Protected Function IterateArchive(RARFile As FolderItem, Mode As Integer = RAR_O
 |Name|Type|Comment|
 |----|----|-------|
 |RARFile|FolderItem|The RAR archive|
-|Mode|Integer|The operation mode|
+|Mode|Integer|The operation mode. By default `RAR_OM_EXTRACT`|
 |Password|String|Optional. The archive password.|
 
 ##Return Value
