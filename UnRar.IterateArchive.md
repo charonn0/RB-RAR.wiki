@@ -13,7 +13,7 @@ Protected Function IterateArchive(RARFile As FolderItem, Mode As Integer = RAR_O
 |Password|String|Optional. The archive password.|
 
 ##Return Value
-An [ArchiveIteraror](https://github.com/charonn0/RB-RAR/wiki/ArchiveIteraror) object for processing the archive.
+An [ArchiveIterator](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator) object for processing the archive.
 
 ##Notes
 A helper function that calls [ArchiveIterator.Open](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.Open).
