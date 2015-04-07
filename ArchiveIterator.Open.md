@@ -18,3 +18,4 @@ Returns an instance of `ArchiveIterator` using the archive file, mode, and passw
 ##See also
 * [UnRAR.IterateArchive](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IterateArchive)
 * [ArchiveIterator.Constructor](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.Constructor)
+* [ArchiveIterator.Close](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.Close)
