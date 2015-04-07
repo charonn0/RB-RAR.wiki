@@ -1,4 +1,4 @@
-# [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[ArchiveIteraror](https://github.com/charonn0/RB-RAR/wiki/ArchiveIteraror).Constructor
+# [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[ArchiveIterator](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator).Constructor
 
 ##Method Signature
 ```vbnet
@@ -14,7 +14,7 @@ Protected Sub Constructor(RARHandle As Integer, ArchFile As FolderItem, Mode As 
 |Password|String|The archive password, if any|
 
 ##Notes
-This Constructor method is protected. Use the [ArchiveIteraror.Open](https://github.com/charonn0/RB-RAR/wiki/ArchiveIteraror.Open) shared method to create a new instance.
+This Constructor method is protected. Use the [ArchiveIterator.Open](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.Open) shared method to create a new instance.
 
 ##See also
 [UnRAR.IterateArchive](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IterateArchive)
