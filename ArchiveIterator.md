@@ -36,7 +36,7 @@ Only one instance can have a given archive open at any given moment.
   Dim outputdir As FolderItem ' assume a valid directory
   Dim rar As UnRAR.ArchiveIterator = UnRAR.IterateArchive(archive)
   Do Until rar.LastError <> 0
-    If Not rar.ProcessItem(UnRAR.RAR_EXTRACT, outputdir) Then Exit Do
+    Call rar.ProcessItem(UnRAR.RAR_EXTRACT, outputdir)
   Loop
   rar.Close
 ```
