@@ -6,7 +6,7 @@ Protected Class ArchiveIterator
 ```
 
 ##Notes
-This class processes a RAR archive. Pass the RAR archive as a `FolderItem` to the class [Constructor](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.Constructor). The archive is processed one entry at a time, from the first entry to the last. 
+This class processes a RAR archive. To create a new instance pass the RAR archive as a `FolderItem` to the [Open](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.Open) shared method. The archive is processed one entry at a time, from the first entry to the last. 
 
 Create a new instance, and access the [CurrentItem](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.CurrentItem) method to read the headers of the current item in the archive.
 
