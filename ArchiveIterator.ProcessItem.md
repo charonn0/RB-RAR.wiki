@@ -8,7 +8,7 @@ Function ProcessItem(ProcessingMode As Integer, ExtractPath As FolderItem = Nil)
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|ProcessingMode|Integer|The action to take when processing the current item (`RAR_EXTRACT`, `RAR_SKIP`, or `RAR_Test`)|
+|ProcessingMode|Integer|The action to take when processing the current item (`RAR_EXTRACT`, `RAR_SKIP`, or `RAR_TEST`)|
 |ExtractPath|FolderItem|Optional. The target file or folder into which the item should be extracted.|
 
 ##Return Value
