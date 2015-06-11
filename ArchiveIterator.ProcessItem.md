@@ -15,4 +15,4 @@ Function ProcessItem(ProcessingMode As Integer, ExtractPath As FolderItem = Nil)
 Returns `True` until an error occurs; note that this includes the normal end of the archive, so check [LastError](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.LastError) for details.
 
 ##Notes
-Pass a folderitem to extract the item using it's original name and folder hierarchy (using the passed directory as the root.) Pass a file to extract directly into the file. Pass `Nil` if the operation does not need an extraction target (i.e. `RAR_SKIP` or `RAR_TEST`) or to extract into the current working directory of your application.
+Pass a directory to extract the item using it's original name and folder hierarchy (relative to the passed directory.) Pass a file to extract directly into the file. Pass `Nil` if the operation does not need an extraction target (i.e. `RAR_SKIP` or `RAR_TEST`) or to extract into the current working directory of your application using the original name.
