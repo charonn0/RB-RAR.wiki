@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
-Function IsSolid() As Boolean
+Function IsEncrypted() As Boolean
 ```
 ##Return Value
 Returns `True` if the archive entry is encrypted.
