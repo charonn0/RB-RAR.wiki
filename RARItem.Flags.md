@@ -1,4 +1,4 @@
-# [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[RARItem](https://github.com/charonn0/RB-RAR/wiki/RARItem).Flags
+# [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[ArchiveEntry](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry).Flags
 
 ##Method Signature
 ```vbnet
