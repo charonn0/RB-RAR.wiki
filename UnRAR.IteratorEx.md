@@ -15,6 +15,12 @@ Call the [MoveNext](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx.Mov
 
 Only one instance can have a given archive open at any given moment.
 
+##Event definitions
+* [ChangeVolume](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx.ChangeVolume)
+* [GetPassword](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx.GetPassword)
+* [ProcessData](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx.ProcessData)
+* [VolumeChanged](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx.VolumeChanged)
+
 ##Methods
 * [ArchiveFile](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator.ArchiveFile)
 * [Close](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx.Close)
