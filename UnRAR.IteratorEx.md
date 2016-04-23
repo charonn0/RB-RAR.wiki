@@ -23,7 +23,7 @@ Only one instance can have a given archive open at any given moment.
 
 ##Methods
 * [ArchiveFile](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator.ArchiveFile)
-* [Close](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx.Close)
+* [Close](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator.Close)
 * [Constructor](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx.Constructor)
 * [CurrentIndex](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator.CurrentIndex)
 * [CurrentItem](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx.CurrentItem)
