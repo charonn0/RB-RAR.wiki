@@ -1,11 +1,11 @@
-# [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[ArchiveIterator](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator).LastError
+# [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[Iterator](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator).LastError
 
 ##Method Signature
 ```vbnet
 Function LastError() As Integer
 ```
 ##Return Value
-The most recent UnRAR error number for the ArchiveIterator.
+The most recent UnRAR error number for the Iterator.
 
 ##Notes
 This value is updated after every call into the UnRAR library.

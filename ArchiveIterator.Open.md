@@ -1,8 +1,8 @@
-# [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[ArchiveIterator](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator).Open
+# [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[Iterator](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator).Open
 
 ##Method Signature
 ```vbnet
-Shared Function Open(RARFile As FolderItem, Mode As Integer, Password As String) As UnRAR.ArchiveIterator
+Shared Function Open(RARFile As FolderItem, Mode As Integer, Password As String) As UnRAR.Iterator
 ```
 
 ##Parameters
@@ -13,9 +13,9 @@ Shared Function Open(RARFile As FolderItem, Mode As Integer, Password As String)
 |Password|String|The archive password, if any|
 
 ##Return value
-Returns an instance of `ArchiveIterator` using the archive file, mode, and password.
+Returns an instance of `Iterator` using the archive file, mode, and password.
 
 ##See also
 * [UnRAR.IterateArchive](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IterateArchive)
-* [ArchiveIterator.Constructor](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.Constructor)
-* [ArchiveIterator.Close](https://github.com/charonn0/RB-RAR/wiki/ArchiveIterator.Close)
+* [Iterator.Constructor](https://github.com/charonn0/RB-RAR/wiki/Iterator.Constructor)
+* [Iterator.Close](https://github.com/charonn0/RB-RAR/wiki/Iterator.Close)
