@@ -1,0 +1,14 @@
+# [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[IteratorEx](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx).GetPassword
+
+##Event Signature
+```vbnet
+Event Function GetPassword(ByRef ArchivePassword As String) As Boolean
+```
+
+##Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|ArchivePassword|String|Passed by reference, the archive password|
+
+##Return value
+Return `True` to indicate that the password was stored in `ArchivePassword`. If you return false then the operation will be aborted.
