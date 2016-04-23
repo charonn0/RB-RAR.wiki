@@ -11,4 +11,4 @@ An [ArchiveEntry](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry) re
 The returned ArchiveEntry contains information about the entry at the current index. Call [MoveNext](https://github.com/charonn0/RB-RAR/wiki/IteratorEx.MoveNext) to process the current item and advance the current index by one.
 
 ##See also
-[IteratorEx.CurrentIndex](https://github.com/charonn0/RB-RAR/wiki/Iterator.CurrentIndex)
+[IteratorEx.CurrentIndex](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator.CurrentIndex)
