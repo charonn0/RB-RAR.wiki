@@ -5,7 +5,7 @@
 Function Version() As Integer
 ```
 ##Return Value
-Returns an Integer representing the DLL version. 
+Returns an Integer representing the DLL version, or `-1` if UnRAR is not available.
 
 ##See also
-* [RARItem.MinimumVersion](https://github.com/charonn0/RB-RAR/wiki/RARItem.MinimumVersion)
+* [ArchiveEntry.MinimumVersion](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry.MinimumVersion)
