@@ -15,4 +15,4 @@ Event Function ProcessData(NewData As MemoryBlock, Length As Integer) As Boolean
 Return `True` to abort the operation.
 
 ##Notes
-This event will be raised whenever the processing mode specified to [MoveNext](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator.MoveNext) is `RAR_EXTRACT` or `RAR_TEST`, but not `RAR_SKIP`. You can use this event in concert with `RAR_TEST` to extract directly into memory.
+This event will be raised whenever the processing mode specified to [MoveNext](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx.MoveNext) is `RAR_EXTRACT` or `RAR_TEST`, but not `RAR_SKIP`. You can use this event in concert with `RAR_TEST` to extract directly into memory.
