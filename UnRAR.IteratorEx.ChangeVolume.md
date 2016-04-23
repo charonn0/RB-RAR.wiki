@@ -18,4 +18,4 @@ Return `True` to indicate that `NextVolume` refers to the next volume and that t
 This event indicates that UnRAR could not locate the next volume in a spanned archive.
 
 ##See also
-[IteratorEx.VolumeChanged](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator.VolumeChanged)
+[IteratorEx.VolumeChanged](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx.VolumeChanged)
