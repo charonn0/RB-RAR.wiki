@@ -8,7 +8,7 @@ Event Function VolumeChanged(VolumeNumber As Integer, NewVolume As FolderItem) A
 |Name|Type|Comment|
 |----|----|-------|
 |VolumeNumber|Integer|The volume number of the new volume|
-|NextVolume|FolderItem|The path to the New volume|
+|NewVolume|FolderItem|The path to the New volume|
 
 ##Return value
 Return `True` to abort the operation.
