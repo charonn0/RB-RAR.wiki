@@ -1,4 +1,4 @@
-# [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[Iterator](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator).Constructor
+# [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[IteratorEx](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx).Constructor
 
 ##Method Signature
 ```vbnet
@@ -13,4 +13,4 @@ Protected Sub Constructor(RARFile As FolderItem, Mode As Integer = UnRAR.RAR_OM_
 |Password|String|Optional. If specified, the archive password|
 
 ##Notes
-Prepares the iterator, but does not open the file itself.
+Prepares the IteratorEx, but does not open the file itself.
