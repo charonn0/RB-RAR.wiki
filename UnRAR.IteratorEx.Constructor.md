@@ -9,7 +9,7 @@ Protected Sub Constructor(RARFile As FolderItem, Mode As Integer = UnRAR.RAR_OM_
 |Name|Type|Comment|
 |----|----|-------|
 |RARFile|FolderItem|A RAR archive|
-|Mode|Integer|Optional. If specified, the operation mode|
+|Mode|Integer|Optional. If specified, the open mode|
 |Password|String|Optional. If specified, the archive password|
 
 ##Notes
