@@ -7,7 +7,7 @@ Inherits UnRAR.Iterator
 ```
 
 ##Notes
-This class processes a RAR archive just like the Iterator class, but with additional features such as Unicode file names, access to encrypted archives, in-memory decompression, and multi-volume archives. To create a new instance pass the RAR archive as a `FolderItem` to the [Constructor](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx.Constructor) method. The archive is processed one entry at a time, from the first entry to the last. 
+This class processes a RAR archive just like the Iterator class, but with additional features such as UTF-16 file names, reading encrypted headers, in-memory decompression, and more robust multi-volume archives. To create a new instance pass the RAR archive as a `FolderItem` to the [Constructor](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx.Constructor) method. The archive is processed one entry at a time, from the first entry to the last. 
 
 Create a new instance, and access the [CurrentItem](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx.CurrentItem) method to read the headers of the current item in the archive.
 
