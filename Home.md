@@ -15,43 +15,36 @@ The Iterator class implements the basic, older UnRAR interface. It does not supp
   Do Until Not rar.MoveNext(UnRAR.RAR_EXTRACT, outputdir)
     App.YieldToNextThread
   Loop
+  If rar.LastError <> UnRAR.ErrorEndArchive Then Raise New UnRAR.RARException(rar.LastError)
   rar.Close
 ```
 ###Extract a single file
 ```vbnet
-  Dim archive As FolderItem ' assume a valid RAR archive
-  Dim outputdir As FolderItem ' assume a valid directory
-  Dim rar As New UnRAR.IteratorEx(archive)
   Dim index As Integer = 2 ' the third file in the archive
-  Do rar.CurrentIndex = index - 1
+  Do Until rar.CurrentItem.Index = index - 1
     App.YieldToNextThread
   Loop Until Not rar.MoveNext(UnRAR.RAR_SKIP)
-  If Not rar.MoveNext(UnRAR.RAR_EXTRACT, outputdir) Then
-    Raise New UnRAR.RARException(rar.LastError)
-  Loop
+  If Not rar.MoveNext(UnRAR.RAR_EXTRACT, outputdir) Then Raise New UnRAR.RARException(rar.LastError)
   rar.Close
 ```
 ###Test an entire archive
 ```vbnet
   Dim archive As FolderItem ' assume a valid RAR archive
-  Dim outputdir As FolderItem ' assume a valid directory
   Dim rar As New UnRAR.IteratorEx(archive)
   Do Until Not rar.MoveNext(UnRAR.RAR_TEST)
     App.YieldToNextThread
   Loop
+  If rar.LastError <> UnRAR.ErrorEndArchive Then Raise New UnRAR.RARException(rar.LastError)
   rar.Close
 ```
 ###Test a single file
 ```vbnet
   Dim archive As FolderItem ' assume a valid RAR archive
-  Dim outputdir As FolderItem ' assume a valid directory
   Dim rar As New UnRAR.IteratorEx(archive)
   Dim index As Integer = 2 ' the third file in the archive
-  Do rar.CurrentIndex = index - 1
+   Do Until rar.CurrentItem.Index = index - 1
     App.YieldToNextThread
   Loop Until Not rar.MoveNext(UnRAR.RAR_SKIP)
-  If Not rar.MoveNext(UnRAR.RAR_TEST) Then
-    Raise New UnRAR.RARException(rar.LastError)
-  Loop
+  If Not rar.MoveNext(UnRAR.RAR_TEST) And rar.LastError <> UnRAR.ErrorEndArchive Then Raise New UnRAR.RARException(rar.LastError)
   rar.Close
 ```
