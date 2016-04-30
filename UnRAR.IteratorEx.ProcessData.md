@@ -9,7 +9,7 @@ Event Function ProcessData(NewData As MemoryBlock, Length As Integer) As Boolean
 |Name|Type|Comment|
 |----|----|-------|
 |NewData|MemoryBlock|A read-only chunk of decompressed data|
-|Length|String|The length, in bytes, of the `NewData`|
+|Length|Integer|The length, in bytes, of the `NewData`|
 
 ##Return value
 Return `True` to abort the operation.
