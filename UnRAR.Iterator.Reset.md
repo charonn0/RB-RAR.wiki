@@ -2,7 +2,12 @@
 
 ##Method Signature
 ```vbnet
-Sub Reset()
+Sub Reset(StartIndex As Integer = 0)
 ```
+##Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|StartIndex|Integer|Optional. If specified, the index at which to start processing the archive|
+
 ##Notes
-Reopens the archive at the first index.
+Reopens the archive at the specified index.
