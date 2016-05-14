@@ -17,4 +17,4 @@ Return `True` to abort the operation.
 This event indicates that UnRAR successfully changed to the volume indicated by the parameters.
 
 ##See also
-[IteratorEx.ChangeVolume](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator.ChangeVolume)
+[IteratorEx.ChangeVolume](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx.ChangeVolume)
