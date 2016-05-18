@@ -34,7 +34,7 @@ The Iterator class implements the basic, older UnRAR interface. It does not supp
   Do
     If Not rar.MoveNext(UnRAR.RAR_TEST) Then Exit Do
   Loop
-  If rar.LastError <> 0 And rar.LastError <> UnRAR.ErrorEndArchive Then 
+  If rar.LastError <> UnRAR.ErrorEndArchive Then 
     MsgBox("Test failed!")
   End If
   rar.Close
