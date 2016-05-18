@@ -19,4 +19,4 @@ Calling this method will apply the `ProcessingMode` to the `CurrentItem` and the
 
 If `ProcessingMode` is `RAR_EXTRACT` then pass a FolderItem to extract into. Pass a directory to extract the item into the directory using the item name (automatically creating subdirectories as needed); pass a non-existing file to extract directly into the file.
 
-If processing mode is `RAR_TEST` or `RAR_SKIP` then pass `Nil` (or omit) as `ExtractPath`.
+If processing mode is `RAR_TEST` or `RAR_SKIP` then pass `Nil` as (or omit) `ExtractPath`.
