@@ -15,4 +15,8 @@ Function MoveNext(ProcessingMode As Integer, ExtractPath As FolderItem = Nil) As
 Returns `True` if the item was successfully processed and the next item is ready. On error or end-of-archive, returns `False`. Check [LastError](https://github.com/charonn0/RB-RAR/wiki/Iterator.LastError) if this method returns `False`.
 
 ##Notes
-Pass a directory to extract the item using it's original name and folder hierarchy (relative to the passed directory.) Pass a file to extract directly into the file. Pass `Nil` if the operation does not need an extraction target (i.e. `RAR_SKIP` or `RAR_TEST`) or to extract into the current working directory of your application using the original name.
+Calling this method will apply the `ProcessingMode` to the `CurrentItem` and then advance the `CurrentItem` by one. 
+
+If `ProcessingMode` is `RAR_EXTRACT` then pass a FolderItem to extract into. Pass a directory to extract the item into the directory using the item name (automatically creating subdirectories as needed); pass a non-existing file to extract directly into the file.
+
+If processing mode is `RAR_TEST` or `RAR_SKIP` then pass `Nil` as `ExtractPath`. Even in testing mode decompressed data will be passed to the [ProcessData](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx.ProcessData) event, allowing for decompression without writing to the disk. In skip mode no data is passed to the `ProcessData` event.
