@@ -10,4 +10,4 @@ Sub Reset(StartIndex As Integer = 0)
 |StartIndex|Integer|Optional. If specified, the index at which to start processing the archive|
 
 ##Notes
-Reopens the archive at the specified index.
+Closes the archive and sets the current index to `StartIndex`. 
