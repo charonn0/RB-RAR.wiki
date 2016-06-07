@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
-Protected Sub Constructor(RARFile As FolderItem, Mode As Integer = UnRAR.RAR_OM_EXTRACT, Password As String = "")
+ Sub Constructor(RARFile As FolderItem, Mode As Integer = UnRAR.RAR_OM_EXTRACT, Password As String = "")
 ```
 
 ##Parameters
