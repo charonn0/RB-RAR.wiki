@@ -1,16 +1,16 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).RARException
 
-##Class Declaration
+## Class Declaration
 ```vbnet
 Public Class RARException
 Inherits RuntimeException
 ```
 
-##Notes
+## Notes
 This class represents a runtime error.
 
-##Methods
+## Methods
 * [Constructor](https://github.com/charonn0/RB-RAR/wiki/UnRAR.RARException.Constructor)
 
-##See also
+## See also
 * [UnRAR.FormatError](https://github.com/charonn0/RB-RAR/wiki/UnRar.FormatError) method.

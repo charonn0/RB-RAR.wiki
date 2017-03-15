@@ -1,10 +1,10 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[ArchiveEntry](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry).HostOS
 
-##Method Signature
+## Method Signature
 ```vbnet
 Function HostOS() As String
 ```
-##Return Value
+## Return Value
 A user-readable name of the operating system used to compress the archive entry. Possible values are:
 
 * `MS-DOS`

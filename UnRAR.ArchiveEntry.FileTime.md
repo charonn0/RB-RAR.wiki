@@ -1,8 +1,8 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[ArchiveEntry](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry).FileTime
 
-##Method Signature
+## Method Signature
 ```vbnet
 Function FileTime() As Date
 ```
-##Return Value
+## Return Value
 A date object representing the modification date and time of the archive entry. 

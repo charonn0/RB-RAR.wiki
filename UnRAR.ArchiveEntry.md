@@ -1,14 +1,14 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).ArchiveEntry
 
-##Class Declaration
+## Class Declaration
 ```vbnet
 Public Class ArchiveEntry
 ```
 
-##Notes
+## Notes
 This class represents a single entry in a RAR archive. 
 
-##Methods
+## Methods
 * [Comment](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry.Comment)
 * [Constructor](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry.Constructor)
 * [CRC32](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry.CRC32)

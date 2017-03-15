@@ -1,11 +1,11 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[Iterator](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator).Destructor
 
-##Method Signature
+## Method Signature
 ```vbnet
 Private Sub Destructor()
 ```
-##Notes
+## Notes
 Closes the archive and destroys the instance.
 
-##See also
+## See also
 [Iterator.Close](https://github.com/charonn0/RB-RAR/wiki/Iterator.Close)

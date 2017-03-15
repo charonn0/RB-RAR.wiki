@@ -1,12 +1,12 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[Iterator](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator).Close
 
-##Method Signature
+## Method Signature
 ```vbnet
 Sub Close()
 ```
 
-##Notes
+## Notes
 Closes the archive and frees all related resources. Called automatically by the class destructor.
 
-##See also
+## See also
 [Iterator.Destructor](https://github.com/charonn0/RB-RAR/wiki/Iterator.Destructor)

@@ -1,20 +1,20 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[ArchiveEntry](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry).Operator_Compare
 
-##Method Signature
+## Method Signature
 ```vbnet
 Function Operator_Compare(OtherItem As UnRAR.ArchiveEntry) As Double
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |OtherItem|ArchiveEntry|The ArchiveEntry to compare `Self` against. May be `Nil`.|
 
 
-##Return Value
+## Return Value
 Returns `0` if `OtherItem` refers to the same archive and index as the current instance.
 
-##Notes
+## Notes
 This is an operator overload method, which means that special calling syntax is used. To invoke the `Operator_Compare` method, use a comparison expression, e.g.:
 
 ```vbnet
