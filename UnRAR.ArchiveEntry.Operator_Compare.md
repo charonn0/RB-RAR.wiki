@@ -2,7 +2,7 @@
 
 ## Method Signature
 ```vbnet
-Function Operator_Compare(OtherItem As UnRAR.ArchiveEntry) As Double
+Function Operator_Compare(OtherItem As UnRAR.ArchiveEntry) As Integer
 ```
 
 ## Parameters
@@ -12,7 +12,7 @@ Function Operator_Compare(OtherItem As UnRAR.ArchiveEntry) As Double
 
 
 ## Return Value
-Returns `0` if `OtherItem` refers to the same archive and index as the current instance.
+Returns `0` if `OtherItem` refers to the same archive and index as the current instance, otherwise non-zero.
 
 ## Notes
 This is an operator overload method, which means that special calling syntax is used. To invoke the `Operator_Compare` method, use a comparison expression, e.g.:
