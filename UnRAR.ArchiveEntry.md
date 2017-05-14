@@ -25,6 +25,6 @@ This class represents a single entry in a RAR archive.
 * [Operator_Compare](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry.Operator_Compare)
 * [PackedSize](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry.PackedSize)
 * [PackingMethod](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry.PackingMethod)
-* [RARFIle](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry.RARFile)
+* [RARFile](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry.RARFile)
 * [UnpackedSize](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry.UnpackedSize)
 * [VolumeName](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry.VolumeName)
