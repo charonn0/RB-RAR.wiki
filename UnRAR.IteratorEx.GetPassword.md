@@ -11,4 +11,4 @@ Event Function GetPassword(ByRef ArchivePassword As String) As Boolean
 |ArchivePassword|String|Passed by reference, a String into which the archive password should be copied.|
 
 ## Return value
-Return `True` to indicate that the password was stored in `ArchivePassword`. If you return false then the operation will be aborted.
+Return `True` to indicate that the password was stored in `ArchivePassword`. If you return `False` then the operation will be aborted.
