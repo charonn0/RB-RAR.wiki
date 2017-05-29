@@ -7,7 +7,7 @@ The project consists of a [module](https://github.com/charonn0/RB-RAR/wiki/Unrar
 The `Iterator` class implements the basic, older UnRAR interface. It does not support Unicode filenames, archives with encrypted headers, or extracting into memory. For almost all archives you should prefer the `IteratorEx` class.
 
 ## Example
-### This example extracts an entire RAR archive into a directory
+This example extracts an entire RAR archive into a directory
 ```vbnet
   Dim archive As FolderItem ' assume a valid RAR archive
   Dim outputdir As FolderItem ' assume a valid directory
