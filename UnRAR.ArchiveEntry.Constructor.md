@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[ArchiveEntry](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry).Constructor
 
 ## Method Signatures
-```vbnet
+```realbasic
 Sub Constructor(Data As RARHeaderData, Index As Integer, RAR As FolderItem)
 Sub Constructor(Data As RARHeaderDataEx, Index As Integer, RAR As FolderItem)
 ```

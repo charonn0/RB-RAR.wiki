@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[RARException](https://github.com/charonn0/RB-RAR/wiki/UnRAR.RARException).Constructor
 
 ## Method Signature
-```vbnet
+```realbasic
 Sub Constructor(RARErrorNumber As Integer)
 ```
 ## Parameters

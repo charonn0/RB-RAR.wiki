@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[IteratorEx](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx).ProcessData
 
 ## Event Signature
-```vbnet
+```realbasic
 Event Function ProcessData(NewData As MemoryBlock, Length As Integer) As Boolean
 ```
 

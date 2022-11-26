@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[Iterator](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator).Constructor
 
 ## Method Signature
-```vbnet
+```realbasic
  Sub Constructor(RARFile As FolderItem, Mode As Integer = UnRAR.RAR_OM_EXTRACT, Password As String = "")
 ```
 

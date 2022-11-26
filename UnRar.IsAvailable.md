@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).IsAvailable
 
 ## Method Signature
-```vbnet
+```realbasic
 Protected Function IsAvailable() As Boolean
 ```
 ## Return Value

@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[Iterator](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator).CurrentItem
 
 ## Method Signature
-```vbnet
+```realbasic
 Function CurrentItem() As UnRAR.ArchiveEntry
 ```
 ## Return value

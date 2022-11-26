@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).Version
 
 ## Method Signature
-```vbnet
+```realbasic
 Function Version() As Integer
 ```
 ## Return Value

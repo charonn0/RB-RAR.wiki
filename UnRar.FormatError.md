@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).FormatError
 
 ## Method Signature
-```vbnet
+```realbasic
 Protected Function FormatError(RARErrorNumber As Integer) As String
 ```
 

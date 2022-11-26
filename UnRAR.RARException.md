@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).RARException
 
 ## Class Declaration
-```vbnet
+```realbasic
 Public Class RARException
 Inherits RuntimeException
 ```

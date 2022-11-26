@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[ArchiveEntry](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry).FileTime
 
 ## Method Signature
-```vbnet
+```realbasic
 Function FileTime() As Date
 ```
 ## Return Value

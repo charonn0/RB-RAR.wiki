@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[IteratorEx](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx).GetPassword
 
 ## Event Signature
-```vbnet
+```realbasic
 Event Function GetPassword(ByRef ArchivePassword As String) As Boolean
 ```
 

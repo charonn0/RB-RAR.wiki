@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[ArchiveEntry](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry).Operator_Compare
 
 ## Method Signature
-```vbnet
+```realbasic
 Function Operator_Compare(OtherItem As UnRAR.ArchiveEntry) As Integer
 ```
 
@@ -17,7 +17,7 @@ Returns `0` if `OtherItem` refers to the same archive and index as the current i
 ## Notes
 This is an operator overload method, which means that special calling syntax is used. To invoke the `Operator_Compare` method, use a comparison expression, e.g.:
 
-```vbnet
+```realbasic
     Dim rar As New UnRAR.Iterator(MyRarFile)
     If Not rar.MoveNext(UnRAR.RAR_TEST) Then MsgBox("Error")
     Dim r1 As UnRAR.ArchiveEntry = rar.CurrentItem

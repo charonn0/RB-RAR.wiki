@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[IteratorEx](https://github.com/charonn0/RB-RAR/wiki/UnRAR.IteratorEx).VolumeChanged
 
 ## Event Signature
-```vbnet
+```realbasic
 Event Function VolumeChanged(VolumeNumber As Integer, NewVolume As FolderItem) As Boolean
 ```
 ## Parameters

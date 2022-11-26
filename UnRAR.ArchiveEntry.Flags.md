@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[ArchiveEntry](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry).Flags
 
 ## Method Signature
-```vbnet
+```realbasic
 Function Flags() As Integer
 ```
 ## Return Value

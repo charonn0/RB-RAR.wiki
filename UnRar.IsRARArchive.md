@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).IsRARArchive
 
 ## Method Signature
-```vbnet
+```realbasic
 Function IsRARArchive(Extends Arch As FolderItem) As Boolean
 ```
 ## Parameters

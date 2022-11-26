@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[Iterator](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator).Destructor
 
 ## Method Signature
-```vbnet
+```realbasic
 Private Sub Destructor()
 ```
 ## Notes

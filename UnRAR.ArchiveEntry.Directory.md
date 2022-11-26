@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[ArchiveEntry](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry).Directory
 
 ## Method Signature
-```vbnet
+```realbasic
 Function Directory() As Boolean
 ```
 ## Return Value

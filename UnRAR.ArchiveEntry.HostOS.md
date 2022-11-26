@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[ArchiveEntry](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry).HostOS
 
 ## Method Signature
-```vbnet
+```realbasic
 Function HostOS() As String
 ```
 ## Return Value

@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[ArchiveEntry](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry).IsSolid
 
 ## Method Signature
-```vbnet
+```realbasic
 Function IsSolid() As Boolean
 ```
 ## Return Value

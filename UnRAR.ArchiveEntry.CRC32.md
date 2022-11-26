@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[ArchiveEntry](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry).CRC32
 
 ## Method Signature
-```vbnet
+```realbasic
 Function CRC32() As Integer
 ```
 ## Return Value

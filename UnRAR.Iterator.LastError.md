@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[Iterator](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator).LastError
 
 ## Method Signature
-```vbnet
+```realbasic
 Function LastError() As Integer
 ```
 ## Return Value

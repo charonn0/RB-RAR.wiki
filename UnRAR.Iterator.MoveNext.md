@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[Iterator](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator).MoveNext
 
 ## Method Signature
-```vbnet
+```realbasic
 Function MoveNext(ProcessingMode As Integer, ExtractPath As FolderItem = Nil) As Boolean
 ```
 

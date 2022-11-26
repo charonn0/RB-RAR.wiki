@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[ArchiveEntry](https://github.com/charonn0/RB-RAR/wiki/UnRAR.ArchiveEntry).PackedSize
 
 ## Method Signature
-```vbnet
+```realbasic
 Function PackedSize() As UInt32
 ```
 ## Return Value

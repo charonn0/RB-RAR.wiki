@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).[Iterator](https://github.com/charonn0/RB-RAR/wiki/UnRAR.Iterator).Reset
 
 ## Method Signature
-```vbnet
+```realbasic
 Sub Reset(StartIndex As Integer = 0)
 ```
 ## Parameters

@@ -1,7 +1,7 @@
 # [UnRAR](https://github.com/charonn0/RB-RAR/wiki/UnRAR-Module).Iterator
 
 ## Class Declaration
-```vbnet
+```realbasic
 Public Class Iterator
 ```
 
@@ -27,7 +27,7 @@ Only one instance can have a given archive open at any given moment.
 
 
 ## Example
-```vbnet
+```realbasic
   Dim archive As FolderItem ' assume a valid RAR archive
   Dim outputdir As FolderItem ' assume a valid directory
   Dim rar As New UnRAR.Iterator(archive)
